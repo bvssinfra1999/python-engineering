@@ -150,7 +150,7 @@ Written with an **engineer's mindset**, focused not just on *how* Python works b
 
 | Category | Tools |
 |----------|-------|
-| 🐍 **Language** | Python 3.12+ |
+| 🐍 **Language** | Python 3.14+ |
 | 🧪 **Environment** | Anaconda · Jupyter · VS Code · uv |
 | ✅ **Quality** | pytest · mypy · Ruff · Black · pre-commit |
 | 🌐 **Web & APIs** | FastAPI · Pydantic · requests · httpx |
