@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#14213d"/>
+    </linearGradient>
+    <linearGradient id="track" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#306998"/>
+      <stop offset="55%" stop-color="#3776AB"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4B8BBE"/><stop offset="100%" stop-color="#306998"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4B8BBE"/><stop offset="100%" stop-color="#2b5b84"/></linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#5A9FD4"/><stop offset="100%" stop-color="#3776AB"/></linearGradient>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6C8EF5"/><stop offset="100%" stop-color="#4361EE"/></linearGradient>
+    <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#26C6DA"/><stop offset="100%" stop-color="#009688"/></linearGradient>
+    <linearGradient id="g6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4FC3F7"/><stop offset="100%" stop-color="#2496ED"/></linearGradient>
+    <linearGradient id="g7" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#34D399"/><stop offset="100%" stop-color="#059669"/></linearGradient>
+    <linearGradient id="g8" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFE873"/><stop offset="100%" stop-color="#F5B700"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" opacity="0.05"/>
+    </pattern>
+    <style>
+      .flow { stroke-dasharray: 10 8; animation: flow 1.6s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -36; } }
+      .node { animation: pulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .82; } }
+      .num { font-size: 11px; font-weight: 700; fill: #8b949e; letter-spacing: 2px; }
+      .title { font-size: 16px; font-weight: 700; fill: #ffffff; }
+      .sub { font-size: 12px; fill: #9fb3c8; }
+      .emoji { font-size: 34px; }
+    </style>
+  </defs>
+
+  <!-- background card -->
+  <rect x="0" y="0" width="1200" height="400" rx="22" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="400" rx="22" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="398" rx="21" fill="none" stroke="#30363d"/>
+
+  <!-- heading -->
+  <text x="600" y="58" text-anchor="middle" font-size="26" font-weight="800" fill="#ffffff">
+    <tspan fill="#FFD43B">🐍 From Basics</tspan><tspan fill="#ffffff"> → </tspan><tspan fill="#5A9FD4">Production</tspan>
+  </text>
+  <text x="600" y="84" text-anchor="middle" font-size="13" fill="#8b949e" letter-spacing="3">THE PYTHON ENGINEERING JOURNEY</text>
+
+  <!-- track -->
+  <line x1="90" y1="190" x2="1110" y2="190" stroke="#21262d" stroke-width="10" stroke-linecap="round"/>
+  <line x1="90" y1="190" x2="1110" y2="190" stroke="url(#track)" stroke-width="4" stroke-linecap="round" class="flow"/>
+
+  <!-- nodes: x = 90 + i*170 -->
+  <g text-anchor="middle">
+    <!-- 1 -->
+    <g transform="translate(90,0)">
+      <circle cx="0" cy="190" r="44" fill="url(#g1)" filter="url(#glow)" class="node"/>
+      <circle cx="0" cy="190" r="44" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+      <text x="0" y="202" class="emoji">🐣</text>
+      <text x="0" y="128" class="num">01</text>
+      <text x="0" y="264" class="title">Basics</text>
+      <text x="0" y="286" class="sub">Syntax · Types</text>
+      <text x="0" y="303" class="sub">Control Flow</text>
+    </g>
+    <!-- 2 -->
+    <g transform="translate(260,0)">
+      <circle cx="0" cy="190" r="44" fill="url(#g2)" filter="url(#glow)" class="node" style="animation-delay:.3s"/>
+      <circle cx="0" cy="190" r="44" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+      <text x="0" y="202" class="emoji">🧩</text>
+      <text x="0" y="128" class="num">02</text>
+      <text x="0" y="264" class="title">Core Python</text>
+      <text x="0" y="286" class="sub">Functions · OOP</text>
+      <text x="0" y="303" class="sub">Modules</text>
+    </g>
+    <!-- 3 -->
+    <g transform="translate(430,0)">
+      <circle cx="0" cy="190" r="44" fill="url(#g3)" filter="url(#glow)" class="node" style="animation-delay:.6s"/>
+      <circle cx="0" cy="190" r="44" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+      <text x="0" y="202" class="emoji">⚡</text>
+      <text x="0" y="128" class="num">03</text>
+      <text x="0" y="264" class="title">Advanced</text>
+      <text x="0" y="286" class="sub">Decorators · Async</text>
+      <text x="0" y="303" class="sub">Generators</text>
+    </g>
+    <!-- 4 -->
+    <g transform="translate(600,0)">
+      <circle cx="0" cy="190" r="44" fill="url(#g4)" filter="url(#glow)" class="node" style="animation-delay:.9s"/>
+      <circle cx="0" cy="190" r="44" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+      <text x="0" y="202" class="emoji">🧱</text>
+      <text x="0" y="128" class="num">04</text>
+      <text x="0" y="264" class="title">Engineering</text>
+      <text x="0" y="286" class="sub">Testing · Typing</text>
+      <text x="0" y="303" class="sub">Clean Code</text>
+    </g>
+    <!-- 5 -->
+    <g transform="translate(770,0)">
+      <circle cx="0" cy="190" r="44" fill="url(#g5)" filter="url(#glow)" class="node" style="animation-delay:1.2s"/>
+      <circle cx="0" cy="190" r="44" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+      <text x="0" y="202" class="emoji">🌐</text>
+      <text x="0" y="128" class="num">05</text>
+      <text x="0" y="264" class="title">Building</text>
+      <text x="0" y="286" class="sub">APIs · Databases</text>
+      <text x="0" y="303" class="sub">CLIs</text>
+    </g>
+    <!-- 6 -->
+    <g transform="translate(940,0)">
+      <circle cx="0" cy="190" r="44" fill="url(#g6)" filter="url(#glow)" class="node" style="animation-delay:1.5s"/>
+      <circle cx="0" cy="190" r="44" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+      <text x="0" y="202" class="emoji">🚀</text>
+      <text x="0" y="128" class="num">06</text>
+      <text x="0" y="264" class="title">Production</text>
+      <text x="0" y="286" class="sub">Docker · CI/CD</text>
+      <text x="0" y="303" class="sub">Observability</text>
+    </g>
+    <!-- 7 -->
+    <g transform="translate(1110,0)">
+      <circle cx="0" cy="190" r="44" fill="url(#g7)" filter="url(#glow)" class="node" style="animation-delay:1.8s"/>
+      <circle cx="0" cy="190" r="44" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+      <text x="0" y="202" class="emoji">🤖</text>
+      <text x="0" y="128" class="num">07</text>
+      <text x="0" y="264" class="title">AI &amp; Automation</text>
+      <text x="0" y="286" class="sub">LLMs · RAG</text>
+      <text x="0" y="303" class="sub">Agents · Infra</text>
+    </g>
+  </g>
+
+  <!-- footer phase bar -->
+  <g font-size="11" font-weight="700" letter-spacing="2" text-anchor="middle">
+    <rect x="40" y="340" width="440" height="28" rx="14" fill="#306998" fill-opacity=".25" stroke="#306998"/>
+    <text x="260" y="358" fill="#7fb3e0">LEARN</text>
+    <rect x="515" y="340" width="340" height="28" rx="14" fill="#4361EE" fill-opacity=".2" stroke="#4361EE"/>
+    <text x="685" y="358" fill="#9fb0ff">ENGINEER</text>
+    <rect x="885" y="340" width="275" height="28" rx="14" fill="#10B981" fill-opacity=".2" stroke="#10B981"/>
+    <text x="1022" y="358" fill="#6ee7b7">SHIP</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplYmZmNjNlNy01YjkyLTQyMzEtOTgzYS04ODI3MmUxMDExNDkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLB+N8TbbxBHdhbCVq+tZNYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0ZGYwNWVlYS0xNWJhLTRlZDctYTY4Ny1lZjUyNWJkMDk2YjVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo9Qi0awZUaPX3kvuWwvisiAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggll+60JHXwvAB5Fb8tKnnb6bbB+VrFJMjN7QohRHesySkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaME7bFAG3UbOd0U6XGceEA0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBippYnUeld5AVEwdMdghIc1Fz4wiErbWhnbCUK82XJvZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSBzZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmViZmY2M2U3LTViOTItNDIzMS05ODNhLTg4MjcyZTEwMTE0OS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmIwNTVkNTczLWIxMzctNDNjOC05NDE4LWUwNjMzZTRlZDliMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCWX7rQkdfC8AHkVvy0qedvptsH5WsUkyM3tCiFEd6zJKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg0EBKZsq9zStxSBXAKy2efclJFZCVWSQSCpuXqhAqQVaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggXbPFdjVlxZDhcjUKKLxBG6QdGUfMFP5DxfoHmHvH8rN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQC4MzadkeafZX7X56uOQRovGB8E7sNZsdCNGnaQ+XJoJaJNM1hyYCllf/ahTKitCAjNS3DJcqSMTCTNeSEZ380s=</c2pa:manifest></metadata></svg>
