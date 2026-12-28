@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 124" role="img" aria-label="Phase 2: Core &amp; Intermediate Python">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1E4568"/><stop offset="1" stop-color="#3776AB"/></linearGradient><clipPath id="c"><rect width="1000" height="124" rx="16"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1000" height="124" fill="url(#g)"/>
+<path d="M560 124C660 60 740 118 830 76S960 40 1000 52V124Z" fill="#FFFFFF" opacity=".07"/><path d="M640 124C740 92 800 122 880 98S970 80 1000 86V124Z" fill="#FFD43B" opacity=".22"/>
+<rect width="112" height="124" fill="#FFD43B"/></g>
+<g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><text x="56" y="82" text-anchor="middle" font-size="58" font-weight="800" fill="#1E4568">2</text>
+<text x="142" y="58" font-size="34" font-weight="700" fill="#FFF">Core &amp; Intermediate Python</text><text x="142" y="92" font-size="20" fill="#E3EEF8">Organize code into classes, modules, and packages</text>
+<text x="970" y="46" text-anchor="end" font-size="18" font-weight="600" fill="#FFD43B">Modules 11 – 15</text></g></svg>
