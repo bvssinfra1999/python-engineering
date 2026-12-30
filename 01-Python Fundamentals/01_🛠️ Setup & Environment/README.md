@@ -173,6 +173,6 @@ Being consistent in what you do brings more than getting motivated once.
 
 <div align="center">
 
-[⬅️ Back to the curriculum](../../README.md#phase-1) &nbsp;•&nbsp; **Next: 02 🔤 Variables & Data Types**
+[⬅️ Back to the curriculum](../../README.md#phase-1) &nbsp;•&nbsp; [Next: 02 🧠 Introduction to Programming & Python ➡️](../02_%F0%9F%A7%A0%20Introduction%20to%20Programming%20%26%20Python)
 
 </div>
