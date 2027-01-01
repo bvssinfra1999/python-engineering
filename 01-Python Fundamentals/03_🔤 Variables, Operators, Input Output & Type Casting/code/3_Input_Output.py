@@ -11,7 +11,7 @@ and type conversion. Be patient, and dry run the code: guess each
 output on paper first, then run the file and compare.
 
 Run it:
-    python 3_input_output.py
+    python 3_Input_Output.py
 """
 
 # ============================================================
