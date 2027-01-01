@@ -14,7 +14,7 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-![Modules](https://img.shields.io/badge/Modules-31-3776AB?style=flat-square)
+![Modules](https://img.shields.io/badge/Modules-30-3776AB?style=flat-square)
 ![Last Commit](https://img.shields.io/github/last-commit/bvssinfra1999/python-engineering?style=flat-square&color=blue)
 
 <br/>
@@ -79,7 +79,7 @@ jupyter notebook
 
 <div align="center">
 
-**31 modules. 5 phases. One clear path.**
+**30 modules. 5 phases. One clear path.**
 
 [![Phase 1](https://img.shields.io/badge/Phase_1-Fundamentals-3776AB?style=for-the-badge&labelColor=1E4568)](#phase-1) [![Phase 2](https://img.shields.io/badge/Phase_2-Core-3776AB?style=for-the-badge&labelColor=1E4568)](#phase-2) [![Phase 3](https://img.shields.io/badge/Phase_3-Advanced-3776AB?style=for-the-badge&labelColor=1E4568)](#phase-3) [![Phase 4](https://img.shields.io/badge/Phase_4-Engineering-3776AB?style=for-the-badge&labelColor=1E4568)](#phase-4) [![Phase 5](https://img.shields.io/badge/Phase_5-Production-FFD43B?style=for-the-badge&labelColor=1E4568)](#phase-5)
 
@@ -87,73 +87,72 @@ jupyter notebook
 
 
 <a id="phase-1"></a>
-<img src="./assets/phase-1.svg" alt="Phase 1: Python Fundamentals. Write small, working programs with confidence. Modules 01 – 11." width="100%" />
+<img src="./assets/phase-1.svg" alt="Phase 1: Python Fundamentals. Write small, working programs with confidence. Modules 01 – 10." width="100%" />
 
 | # | Module | What you'll find |
 |:-:|:--|:--|
 | **01** | 🛠️ **[Setup & Environment](./01-Python%20Fundamentals/01_%F0%9F%9B%A0%EF%B8%8F%20Setup%20%26%20Environment)** | Python install, Anaconda, Jupyter, VS Code, virtual environments, uv |
 | **02** | 🧠 **[Introduction to Programming & Python](./01-Python%20Fundamentals/02_%F0%9F%A7%A0%20Introduction%20to%20Programming%20%26%20Python)** | What a program is, how code runs, why Python, syntax, comments, `print()` |
-| **03** | 🔤 **[Variables & Data Types](./01-Python%20Fundamentals/03_%F0%9F%94%A4%20Variables%20%26%20Data%20Types)** | `int`, `float`, `str`, `bool`, type conversion |
-| **04** | ➕ **[Operators & Expressions](./01-Python%20Fundamentals/04_%E2%9E%95%20Operators%20%26%20Expressions)** | Arithmetic, comparison, logical, bitwise |
-| **05** | 🔀 **Control Flow** | `if` / `elif` / `else`, `match`-`case` |
-| **06** | 🔁 **Loops** | `for`, `while`, `break`, `continue`, `range`, `enumerate` |
-| **07** | ✂️ **Strings in Depth** | Slicing, methods, f-strings, formatting |
-| **08** | 📚 **Data Structures** | Lists, tuples, sets, dictionaries |
-| **09** | 🧮 **Functions** | Arguments, `*args` / `**kwargs`, scope, lambda |
-| **10** | 📁 **File Handling** | Read/write, CSV, JSON, `pathlib` |
-| **11** | 🚨 **Error Handling** | `try` / `except` / `finally`, custom exceptions |
+| **03** | 🔤 **[Variables, Operators, Input/Output & Type Casting](./01-Python%20Fundamentals/03_%F0%9F%94%A4%20Variables,%20Operators,%20Input%20Output%20%26%20Type%20Casting)** | Variables, `int` / `float` / `str` / `bool`, operators, `input()`, `print()`, type casting |
+| **04** | 🔀 **Control Flow** | `if` / `elif` / `else`, `match`-`case` |
+| **05** | 🔁 **Loops** | `for`, `while`, `break`, `continue`, `range`, `enumerate` |
+| **06** | ✂️ **Strings in Depth** | Slicing, methods, f-strings, formatting |
+| **07** | 📚 **Data Structures** | Lists, tuples, sets, dictionaries |
+| **08** | 🧮 **Functions** | Arguments, `*args` / `**kwargs`, scope, lambda |
+| **09** | 📁 **File Handling** | Read/write, CSV, JSON, `pathlib` |
+| **10** | 🚨 **Error Handling** | `try` / `except` / `finally`, custom exceptions |
 
 <br/>
 
 <a id="phase-2"></a>
-<img src="./assets/phase-2.svg" alt="Phase 2: Core &amp; Intermediate Python. Organize code into classes, modules, and packages. Modules 12 – 16." width="100%" />
+<img src="./assets/phase-2.svg" alt="Phase 2: Core &amp; Intermediate Python. Organize code into classes, modules, and packages. Modules 11 – 15." width="100%" />
 
 | # | Module | What you'll find |
 |:-:|:--|:--|
-| **12** | 🎯 **Comprehensions** | List, dict, set, and generator expressions |
-| **13** | 📦 **Modules & Packages** | Imports, `__init__.py`, project layout |
-| **14** | 🧰 **Standard Library** | `os`, `sys`, `datetime`, `collections`, `itertools`, `re` |
-| **15** | 🏛️ **Object-Oriented Programming** | Classes, inheritance, polymorphism, dunder methods |
-| **16** | 🔄 **Iterators & Generators** | `yield`, lazy evaluation, memory efficiency |
+| **11** | 🎯 **Comprehensions** | List, dict, set, and generator expressions |
+| **12** | 📦 **Modules & Packages** | Imports, `__init__.py`, project layout |
+| **13** | 🧰 **Standard Library** | `os`, `sys`, `datetime`, `collections`, `itertools`, `re` |
+| **14** | 🏛️ **Object-Oriented Programming** | Classes, inheritance, polymorphism, dunder methods |
+| **15** | 🔄 **Iterators & Generators** | `yield`, lazy evaluation, memory efficiency |
 
 <br/>
 
 <a id="phase-3"></a>
-<img src="./assets/phase-3.svg" alt="Phase 3: Advanced Python. Write faster, more expressive code. Modules 17 – 21." width="100%" />
+<img src="./assets/phase-3.svg" alt="Phase 3: Advanced Python. Write faster, more expressive code. Modules 16 – 20." width="100%" />
 
 | # | Module | What you'll find |
 |:-:|:--|:--|
-| **17** | 🎀 **Decorators & Closures** | Function wrappers, `functools`, real use cases |
-| **18** | 🚪 **Context Managers** | `with`, `__enter__` / `__exit__`, `contextlib` |
-| **19** | ⏱️ **Concurrency** | Threading, multiprocessing, `asyncio`, task groups |
-| **20** | 🧬 **Advanced OOP** | Dataclasses, ABCs, protocols, metaclasses |
-| **21** | 🏎️ **Performance** | Profiling, memory, optimization techniques |
+| **16** | 🎀 **Decorators & Closures** | Function wrappers, `functools`, real use cases |
+| **17** | 🚪 **Context Managers** | `with`, `__enter__` / `__exit__`, `contextlib` |
+| **18** | ⏱️ **Concurrency** | Threading, multiprocessing, `asyncio`, task groups |
+| **19** | 🧬 **Advanced OOP** | Dataclasses, ABCs, protocols, metaclasses |
+| **20** | 🏎️ **Performance** | Profiling, memory, optimization techniques |
 
 <br/>
 
 <a id="phase-4"></a>
-<img src="./assets/phase-4.svg" alt="Phase 4: Software Engineering Practices. Make code typed, tested, and maintainable. Modules 22 – 26." width="100%" />
+<img src="./assets/phase-4.svg" alt="Phase 4: Software Engineering Practices. Make code typed, tested, and maintainable. Modules 21 – 25." width="100%" />
 
 | # | Module | What you'll find |
 |:-:|:--|:--|
-| **22** | 🏷️ **Type Hints** | `typing`, mypy, Pydantic models |
-| **23** | 🧪 **Testing** | pytest, fixtures, parametrization, mocking, coverage |
-| **24** | ✨ **Clean Code & Tooling** | PEP 8, Ruff, Black, pre-commit, SOLID |
-| **25** | 📝 **Logging & Config** | `logging`, structured logs, env vars, settings |
-| **26** | 🎁 **Packaging & Dependencies** | `pyproject.toml`, uv/Poetry, publishing to PyPI |
+| **21** | 🏷️ **Type Hints** | `typing`, mypy, Pydantic models |
+| **22** | 🧪 **Testing** | pytest, fixtures, parametrization, mocking, coverage |
+| **23** | ✨ **Clean Code & Tooling** | PEP 8, Ruff, Black, pre-commit, SOLID |
+| **24** | 📝 **Logging & Config** | `logging`, structured logs, env vars, settings |
+| **25** | 🎁 **Packaging & Dependencies** | `pyproject.toml`, uv/Poetry, publishing to PyPI |
 
 <br/>
 
 <a id="phase-5"></a>
-<img src="./assets/phase-5.svg" alt="Phase 5: Building &amp; Shipping to Production. Build real services, automate infrastructure, add AI. Modules 27 – 31." width="100%" />
+<img src="./assets/phase-5.svg" alt="Phase 5: Building &amp; Shipping to Production. Build real services, automate infrastructure, add AI. Modules 26 – 30." width="100%" />
 
 | # | Module | What you'll find |
 |:-:|:--|:--|
-| **27** | 🌐 **APIs with FastAPI** | REST APIs, validation, auth, async endpoints, OpenAPI docs |
-| **28** | 🗄️ **Databases** | SQL, SQLAlchemy, migrations, Redis |
-| **29** | 🐳 **Docker & CI/CD** | Containerizing apps, GitHub Actions pipelines |
-| **30** | ⚙️ **Automation & Infra Scripting** | CLIs, Boto3 for AWS, scheduling, `subprocess` |
-| **31** | 🤖 **Python for AI** | NumPy, Pandas, LLM APIs, embeddings, RAG, tool calling, AI agents |
+| **26** | 🌐 **APIs with FastAPI** | REST APIs, validation, auth, async endpoints, OpenAPI docs |
+| **27** | 🗄️ **Databases** | SQL, SQLAlchemy, migrations, Redis |
+| **28** | 🐳 **Docker & CI/CD** | Containerizing apps, GitHub Actions pipelines |
+| **29** | ⚙️ **Automation & Infra Scripting** | CLIs, Boto3 for AWS, scheduling, `subprocess` |
+| **30** | 🤖 **Python for AI** | NumPy, Pandas, LLM APIs, embeddings, RAG, tool calling, AI agents |
 
 ---
 

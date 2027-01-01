@@ -59,6 +59,6 @@ python -m dis bill.py         # the bytecode
 
 <div align="center">
 
-[⬅️ Back to the curriculum](../../README.md#phase-1) &nbsp;•&nbsp; [Next: 03 🔤 Variables & Data Types ➡️](../03_%F0%9F%94%A4%20Variables%20%26%20Data%20Types)
+[⬅️ Back to the curriculum](../../README.md#phase-1) &nbsp;•&nbsp; [Next: 03 🔤 Variables, Operators, Input/Output & Type Casting ➡️](../03_%F0%9F%94%A4%20Variables,%20Operators,%20Input%20Output%20%26%20Type%20Casting)
 
 </div>
