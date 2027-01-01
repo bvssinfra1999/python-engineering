@@ -11,8 +11,25 @@
 
 ---
 
-> [!NOTE]
-> Notes and code for this module are on the way.
+## 📖 Notes
+
+📘 **[3.1 Variables, Operators, Input/Output and Type Casting](./3.1_Variables_Operators_Input_Output_and_Type_Casting.pdf)**
+
+Read one part of the notes, then run the file that goes with it.
+
+| Part | Topics in the notes | Practice file |
+|:--|:--|:--|
+| **Variables** | 1 to 6 | 📓 [`1_Variables_InDepth.ipynb`](./code/1_Variables_InDepth.ipynb) |
+| **Operators** | 7 to 13 | 📓 [`2_Operators&Expressions.ipynb`](./code/2_Operators%26Expressions.ipynb) |
+| **Input and output** | 14 and 15 | 🐍 [`3_Input_Output.py`](./code/3_Input_Output.py) |
+| **Types and casting** | 16 to 21 | 📓 [`4_Type_Conversion_Indepth.ipynb`](./code/4_Type_Conversion_Indepth.ipynb) |
+
+The notes end with common mistakes, practice tasks with answers, and a one-page revision.
+
+> [!TIP]
+> Some notebook cells stop with an error on purpose, to show what the error looks like.
+
+---
 
 ## 🎯 What this module covers
 
@@ -78,6 +95,18 @@ Total: 750.0
 Over 500? True
 <class 'float'> <class 'int'>
 ```
+
+---
+
+## ✅ Checklist
+
+- [ ] I can explain why a variable points to a value
+- [ ] I know why changing `list2` can also change `list1`
+- [ ] I can say when to use `==` and when to use `is`
+- [ ] I can work out `2 + 3 * 2 ** 2` without running it
+- [ ] I can print a neat number with an f-string, such as `{total:.2f}`
+- [ ] I remember that `input()` always gives text, and I cast it before doing maths
+- [ ] I can explain why `int("3.5")` fails and how to fix it
 
 ---
 
