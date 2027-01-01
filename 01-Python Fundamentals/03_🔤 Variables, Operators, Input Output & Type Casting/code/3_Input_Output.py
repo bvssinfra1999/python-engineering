@@ -92,4 +92,4 @@ print(f"After casting to float: {decimal_1 + decimal_2}")
 #   1. print() shows a value, input() reads a value.
 #   2. input() always gives str.
 #   3. Cast with int() or float() before doing maths.
-# ============================================================
+# ============================================================
