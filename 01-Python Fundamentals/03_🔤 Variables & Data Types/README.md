@@ -49,6 +49,6 @@ Asha 25 1.62 True
 
 <div align="center">
 
-[⬅️ Previous: 02 🧠 Introduction to Programming & Python](../02_%F0%9F%A7%A0%20Introduction%20to%20Programming%20%26%20Python) &nbsp;•&nbsp; [Back to the curriculum](../../README.md#phase-1)
+[⬅️ Previous: 02 🧠 Introduction to Programming & Python](../02_%F0%9F%A7%A0%20Introduction%20to%20Programming%20%26%20Python) &nbsp;•&nbsp; [Back to the curriculum](../../README.md#phase-1) &nbsp;•&nbsp; [Next: 04 ➕ Operators & Expressions ➡️](../04_%E2%9E%95%20Operators%20%26%20Expressions)
 
 </div>

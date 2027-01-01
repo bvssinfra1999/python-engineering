@@ -94,7 +94,7 @@ jupyter notebook
 | **01** | 🛠️ **[Setup & Environment](./01-Python%20Fundamentals/01_%F0%9F%9B%A0%EF%B8%8F%20Setup%20%26%20Environment)** | Python install, Anaconda, Jupyter, VS Code, virtual environments, uv |
 | **02** | 🧠 **[Introduction to Programming & Python](./01-Python%20Fundamentals/02_%F0%9F%A7%A0%20Introduction%20to%20Programming%20%26%20Python)** | What a program is, how code runs, why Python, syntax, comments, `print()` |
 | **03** | 🔤 **[Variables & Data Types](./01-Python%20Fundamentals/03_%F0%9F%94%A4%20Variables%20%26%20Data%20Types)** | `int`, `float`, `str`, `bool`, type conversion |
-| **04** | ➕ **Operators & Expressions** | Arithmetic, comparison, logical, bitwise |
+| **04** | ➕ **[Operators & Expressions](./01-Python%20Fundamentals/04_%E2%9E%95%20Operators%20%26%20Expressions)** | Arithmetic, comparison, logical, bitwise |
 | **05** | 🔀 **Control Flow** | `if` / `elif` / `else`, `match`-`case` |
 | **06** | 🔁 **Loops** | `for`, `while`, `break`, `continue`, `range`, `enumerate` |
 | **07** | ✂️ **Strings in Depth** | Slicing, methods, f-strings, formatting |
