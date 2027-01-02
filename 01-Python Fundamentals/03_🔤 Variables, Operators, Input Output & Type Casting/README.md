@@ -112,6 +112,6 @@ Over 500? True
 
 <div align="center">
 
-[⬅️ Previous: 02 🧠 Introduction to Programming & Python](../02_%F0%9F%A7%A0%20Introduction%20to%20Programming%20%26%20Python) &nbsp;•&nbsp; [Back to the curriculum](../../README.md#phase-1)
+[⬅️ Previous: 02 🧠 Introduction to Programming & Python](../02_%F0%9F%A7%A0%20Introduction%20to%20Programming%20%26%20Python) &nbsp;•&nbsp; [Back to the curriculum](../../README.md#phase-1) &nbsp;•&nbsp; [Next: 04 🔀 Control Flow ➡️](../04_%F0%9F%94%80%20Control%20Flow)
 
 </div>

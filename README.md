@@ -94,7 +94,7 @@ jupyter notebook
 | **01** | 🛠️ **[Setup & Environment](./01-Python%20Fundamentals/01_%F0%9F%9B%A0%EF%B8%8F%20Setup%20%26%20Environment)** | Python install, Anaconda, Jupyter, VS Code, virtual environments, uv |
 | **02** | 🧠 **[Introduction to Programming & Python](./01-Python%20Fundamentals/02_%F0%9F%A7%A0%20Introduction%20to%20Programming%20%26%20Python)** | What a program is, how code runs, why Python, syntax, comments, `print()` |
 | **03** | 🔤 **[Variables, Operators, Input/Output & Type Casting](./01-Python%20Fundamentals/03_%F0%9F%94%A4%20Variables,%20Operators,%20Input%20Output%20%26%20Type%20Casting)** | Variables, `int` / `float` / `str` / `bool`, operators, `input()`, `print()`, type casting |
-| **04** | 🔀 **Control Flow** | `if` / `elif` / `else`, `match`-`case` |
+| **04** | 🔀 **[Control Flow](./01-Python%20Fundamentals/04_%F0%9F%94%80%20Control%20Flow)** | `if` / `elif` / `else`, conditions, nested `if`, one-line `if`, `pass`, `match`-`case` |
 | **05** | 🔁 **Loops** | `for`, `while`, `break`, `continue`, `range`, `enumerate` |
 | **06** | ✂️ **Strings in Depth** | Slicing, methods, f-strings, formatting |
 | **07** | 📚 **Data Structures** | Lists, tuples, sets, dictionaries |
